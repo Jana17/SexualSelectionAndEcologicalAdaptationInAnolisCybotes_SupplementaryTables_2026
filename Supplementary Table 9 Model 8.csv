@@ -1,0 +1,57 @@
+Response variable,Predictor variable,Posterior median,Credible interval,Probability of direction
+Humerus,M dewlap luminance contrast,-0.06,-0.41   :   0.27,63.96%
+Humerus,SVL,1.20,1.08   :   1.33,100.00%
+Humerus,Sex (female),-0.35,-0.53   :   -0.17,99.94%
+Humerus,Observer 1,-0.01,-0.13   :   0.10,60.05%
+Humerus,Observer 2,-0.04,-0.14   :   0.06,79.77%
+Humerus,M dewlap luminance contrast :Sex,0.10,-0.06   :   0.27,90.40%
+Humerus,SVL :Sex,-0.23,-0.35   :   -0.10,99.98%
+Ulna,M dewlap luminance contrast,-0.02,-0.19   :   0.14,59.35%
+Ulna,SVL,1.12,1.04   :   1.20,100.00%
+Ulna,Sex (female),-0.23,-0.31   :   -0.16,100.00%
+Ulna,Observer 1,-0.01,-0.08   :   0.05,60.14%
+Ulna,Observer 2,-0.02,-0.07   :   0.04,74.35%
+Ulna,M dewlap luminance contrast :Sex,0.11,0.04   :   0.18,99.87%
+Ulna,SVL :Sex,-0.15,-0.23   :   -0.07,100.00%
+Femur,M dewlap luminance contrast,0.03,-0.25   :   0.30,58.33%
+Femur,SVL,1.67,1.52   :   1.83,100.00%
+Femur,Sex (female),-0.40,-0.60   :   -0.21,99.96%
+Femur,Observer 1,-0.03,-0.16   :   0.10,68.63%
+Femur,Observer 2,-0.04,-0.16   :   0.07,76.78%
+Femur,M dewlap luminance contrast :Sex,0.14,-0.02   :   0.29,96.06%
+Femur,SVL :Sex,-0.16,-0.31   :   -0.01,97.94%
+Tibia,M dewlap luminance contrast,0.12,-0.16   :   0.39,81.34%
+Tibia,SVL,1.26,1.14   :   1.39,100.00%
+Tibia,Sex (female),-0.47,-0.59   :   -0.35,100.00%
+Tibia,Observer 1,-0.02,-0.12   :   0.08,65.69%
+Tibia,Observer 2,-0.03,-0.12   :   0.06,76.37%
+Tibia,M dewlap luminance contrast :Sex,0.05,-0.05   :   0.15,86.91%
+Tibia,SVL :Sex,-0.16,-0.28   :   -0.04,99.68%
+sigma_Humerus,M dewlap luminance contrast,0.22,0.02   :   0.44,98.48%
+sigma_Humerus,Mean SVL,0.00,-0.50   :   0.43,51.78%
+sigma_Humerus,Sex (female),-0.16,-0.63   :   0.25,78.03%
+sigma_Humerus,Observer 1,-0.14,-0.28   :   -0.01,98.09%
+sigma_Humerus,Observer 2,-0.05,-0.15   :   0.06,81.28%
+sigma_Humerus,M dewlap luminance contrast :Sex,0.00,-0.21   :   0.20,52.19%
+sigma_Humerus,Mean SVL :Sex,-0.05,-0.50   :   0.40,60.86%
+sigma_Ulna,M dewlap luminance contrast,0.33,0.09   :   0.64,99.43%
+sigma_Ulna,Mean SVL,-0.34,-1.08   :   0.24,87.23%
+sigma_Ulna,Sex (female),-0.26,-0.94   :   0.31,81.33%
+sigma_Ulna,Observer 1,0.05,-0.07   :   0.18,79.90%
+sigma_Ulna,Observer 2,-0.03,-0.14   :   0.07,72.84%
+sigma_Ulna,M dewlap luminance contrast :Sex,-0.19,-0.45   :   0.04,95.73%
+sigma_Ulna,Mean SVL :Sex,0.16,-0.35   :   0.77,74.28%
+sigma_Femur,M dewlap luminance contrast,0.13,-0.14   :   0.39,86.47%
+sigma_Femur,Mean SVL,-0.10,-0.69   :   0.51,65.57%
+sigma_Femur,Sex (female),-0.17,-0.74   :   0.40,75.14%
+sigma_Femur,Observer 1,-0.18,-0.31   :   -0.05,99.77%
+sigma_Femur,Observer 2,0.05,-0.06   :   0.15,82.03%
+sigma_Femur,M dewlap luminance contrast :Sex,-0.03,-0.26   :   0.26,61.59%
+sigma_Femur,Mean SVL :Sex,0.14,-0.51   :   0.69,73.11%
+sigma_Tibia,M dewlap luminance contrast,0.26,0.00   :   0.51,97.39%
+sigma_Tibia,Mean SVL,-0.10,-0.63   :   0.47,66.74%
+sigma_Tibia,Sex (female),-0.13,-0.62   :   0.39,72.78%
+sigma_Tibia,Observer 1,0.00,-0.12   :   0.13,50.90%
+sigma_Tibia,Observer 2,0.02,-0.09   :   0.12,62.99%
+sigma_Tibia,M dewlap luminance contrast :Sex,0.04,-0.12   :   0.18,69.62%
+sigma_Tibia,Mean SVL :Sex,-0.10,-0.42   :   0.23,73.97%

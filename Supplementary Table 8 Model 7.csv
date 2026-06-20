@@ -1,0 +1,57 @@
+Response variable,Predictor variable,Posterior median,Credible interval,Probability of direction
+Humerus,M dewlap colour contrast,0.00,-0.37   :   0.35,51.41%
+Humerus,SVL,1.19,1.07   :   1.31,100.00%
+Humerus,Sex (female),-0.38,-0.50   :   -0.25,100.00%
+Humerus,Observer 1,-0.01,-0.13   :   0.10,59.54%
+Humerus,Observer 2,-0.05,-0.15   :   0.05,83.45%
+Humerus,M dewlap colour contrast :Sex,0.18,0.07   :   0.28,99.85%
+Humerus,SVL :Sex,-0.26,-0.38   :   -0.14,100.00%
+Ulna,M dewlap colour contrast,0.06,-0.10   :   0.21,79.57%
+Ulna,SVL,1.10,1.01   :   1.18,100.00%
+Ulna,Sex (female),-0.26,-0.36   :   -0.17,100.00%
+Ulna,Observer 1,-0.01,-0.08   :   0.05,64.46%
+Ulna,Observer 2,-0.02,-0.07   :   0.03,76.65%
+Ulna,M dewlap colour contrast :Sex,0.10,0.02   :   0.19,99.09%
+Ulna,SVL :Sex,-0.17,-0.25   :   -0.09,100.00%
+Femur,M dewlap colour contrast,0.03,-0.24   :   0.30,59.54%
+Femur,SVL,1.65,1.50   :   1.81,100.00%
+Femur,Sex (female),-0.43,-0.64   :   -0.23,99.95%
+Femur,Observer 1,-0.04,-0.16   :   0.09,72.31%
+Femur,Observer 2,-0.05,-0.16   :   0.06,80.33%
+Femur,M dewlap colour contrast :Sex,0.15,0.00   :   0.31,97.23%
+Femur,SVL :Sex,-0.17,-0.33   :   -0.02,98.78%
+Tibia,M dewlap colour contrast,0.20,-0.06   :   0.45,94.38%
+Tibia,SVL,1.25,1.13   :   1.37,100.00%
+Tibia,Sex (female),-0.48,-0.61   :   -0.36,100.00%
+Tibia,Observer 1,-0.02,-0.13   :   0.08,67.55%
+Tibia,Observer 2,-0.03,-0.11   :   0.05,75.82%
+Tibia,M dewlap colour contrast :Sex,0.06,-0.04   :   0.15,88.05%
+Tibia,SVL :Sex,-0.17,-0.29   :   -0.05,99.73%
+sigma_Humerus,M dewlap colour contrast,0.24,-0.07   :   0.60,93.82%
+sigma_Humerus,Mean SVL,-0.10,-0.88   :   0.61,59.91%
+sigma_Humerus,Sex (female),-0.24,-0.96   :   0.43,77.34%
+sigma_Humerus,Observer 1,-0.13,-0.26   :   0.01,96.55%
+sigma_Humerus,Observer 2,-0.05,-0.16   :   0.06,81.38%
+sigma_Humerus,M dewlap colour contrast :Sex,-0.01,-0.29   :   0.34,57.65%
+sigma_Humerus,Mean SVL :Sex,-0.04,-0.83   :   0.58,51.80%
+sigma_Ulna,M dewlap colour contrast,0.48,0.11   :   0.93,99.18%
+sigma_Ulna,Mean SVL,-0.66,-1.65   :   0.19,94.48%
+sigma_Ulna,Sex (female),-0.55,-1.46   :   0.25,91.78%
+sigma_Ulna,Observer 1,0.05,-0.07   :   0.17,78.82%
+sigma_Ulna,Observer 2,-0.04,-0.14   :   0.06,75.59%
+sigma_Ulna,M dewlap colour contrast :Sex,-0.02,-0.48   :   0.38,52.42%
+sigma_Ulna,Mean SVL :Sex,-0.18,-1.06   :   0.82,67.72%
+sigma_Femur,M dewlap colour contrast,0.07,-0.41   :   0.49,66.80%
+sigma_Femur,Mean SVL,-0.02,-0.96   :   1.09,54.43%
+sigma_Femur,Sex (female),-0.10,-0.99   :   0.91,61.28%
+sigma_Femur,Observer 1,-0.18,-0.30   :   -0.05,99.67%
+sigma_Femur,Observer 2,0.05,-0.06   :   0.15,81.08%
+sigma_Femur,M dewlap colour contrast :Sex,0.00,-0.37   :   0.46,54.49%
+sigma_Femur,Mean SVL :Sex,0.10,-0.90   :   0.94,63.87%
+sigma_Tibia,M dewlap colour contrast,0.34,-0.01   :   0.66,97.36%
+sigma_Tibia,Mean SVL,-0.31,-0.98   :   0.44,83.00%
+sigma_Tibia,Sex (female),-0.31,-0.93   :   0.35,85.35%
+sigma_Tibia,Observer 1,0.01,-0.12   :   0.13,53.41%
+sigma_Tibia,Observer 2,0.01,-0.09   :   0.12,58.65%
+sigma_Tibia,M dewlap colour contrast :Sex,0.04,-0.17   :   0.26,67.83%
+sigma_Tibia,Mean SVL :Sex,-0.12,-0.62   :   0.34,71.48%

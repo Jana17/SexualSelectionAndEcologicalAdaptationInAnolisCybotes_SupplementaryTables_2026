@@ -1,0 +1,57 @@
+Response variable,Predictor variable,Posterior median,Credible interval,Probability of direction
+Humerus,M Size,-0.11,-0.46   :   0.21,77.17%
+Humerus,SVL,1.19,1.07   :   1.32,100.00%
+Humerus,Sex (female),-0.36,-0.50   :   -0.21,99.94%
+Humerus,Observer 1,-0.01,-0.13   :   0.11,57.04%
+Humerus,Observer 2,-0.04,-0.14   :   0.06,80.32%
+Humerus,M Size :Sex,0.17,0.03   :   0.31,98.63%
+Humerus,SVL :Sex,-0.25,-0.37   :   -0.13,99.99%
+Ulna,M Size,-0.05,-0.21   :   0.11,73.33%
+Ulna,SVL,1.10,1.01   :   1.18,100.00%
+Ulna,Sex (female),-0.24,-0.33   :   -0.16,100.00%
+Ulna,Observer 1,-0.01,-0.08   :   0.06,61.67%
+Ulna,Observer 2,-0.02,-0.07   :   0.03,76.72%
+Ulna,M Size :Sex,0.13,0.06   :   0.21,99.92%
+Ulna,SVL :Sex,-0.18,-0.26   :   -0.10,99.99%
+Femur,M Size,-0.05,-0.32   :   0.23,65.63%
+Femur,SVL,1.66,1.50   :   1.81,100.00%
+Femur,Sex (female),-0.41,-0.59   :   -0.24,99.98%
+Femur,Observer 1,-0.03,-0.16   :   0.09,70.62%
+Femur,Observer 2,-0.04,-0.16   :   0.07,76.87%
+Femur,M Size :Sex,0.19,0.04   :   0.34,99.05%
+Femur,SVL :Sex,-0.18,-0.34   :   -0.03,99.06%
+Tibia,M Size,0.09,-0.19   :   0.36,76.05%
+Tibia,SVL,1.25,1.13   :   1.37,100.00%
+Tibia,Sex (female),-0.47,-0.59   :   -0.36,100.00%
+Tibia,Observer 1,-0.02,-0.13   :   0.08,68.00%
+Tibia,Observer 2,-0.03,-0.12   :   0.05,77.30%
+Tibia,M Size :Sex,0.07,-0.03   :   0.17,91.69%
+Tibia,SVL :Sex,-0.18,-0.29   :   -0.06,99.83%
+sigma_Humerus,M Size,0.20,0.02   :   0.41,98.41%
+sigma_Humerus,Mean SVL,0.02,-0.46   :   0.44,57.31%
+sigma_Humerus,Sex (female),-0.13,-0.58   :   0.27,74.62%
+sigma_Humerus,Observer 1,-0.15,-0.28   :   -0.01,98.29%
+sigma_Humerus,Observer 2,-0.06,-0.16   :   0.05,84.71%
+sigma_Humerus,M Size :Sex,-0.01,-0.19   :   0.19,55.95%
+sigma_Humerus,Mean SVL :Sex,-0.06,-0.53   :   0.34,59.59%
+sigma_Ulna,M Size,0.35,0.21   :   0.50,99.98%
+sigma_Ulna,Mean SVL,-0.32,-0.66   :   0.00,97.36%
+sigma_Ulna,Sex (female),-0.22,-0.60   :   0.16,89.02%
+sigma_Ulna,Observer 1,0.03,-0.10   :   0.15,66.53%
+sigma_Ulna,Observer 2,-0.04,-0.14   :   0.05,81.27%
+sigma_Ulna,M Size :Sex,-0.15,-0.41   :   0.08,90.21%
+sigma_Ulna,Mean SVL :Sex,0.09,-0.42   :   0.66,62.13%
+sigma_Femur,M Size,0.14,-0.12   :   0.37,88.35%
+sigma_Femur,Mean SVL,-0.08,-0.64   :   0.53,62.74%
+sigma_Femur,Sex (female),-0.15,-0.70   :   0.41,72.39%
+sigma_Femur,Observer 1,-0.18,-0.31   :   -0.06,99.70%
+sigma_Femur,Observer 2,0.04,-0.06   :   0.14,78.92%
+sigma_Femur,M Size :Sex,-0.05,-0.26   :   0.19,70.82%
+sigma_Femur,Mean SVL :Sex,0.16,-0.41   :   0.62,77.01%
+sigma_Tibia,M Size,0.28,0.09   :   0.46,99.62%
+sigma_Tibia,Mean SVL,-0.17,-0.56   :   0.26,81.02%
+sigma_Tibia,Sex (female),-0.20,-0.57   :   0.20,85.92%
+sigma_Tibia,Observer 1,-0.01,-0.13   :   0.12,56.17%
+sigma_Tibia,Observer 2,0.01,-0.09   :   0.12,59.66%
+sigma_Tibia,M Size :Sex,0.06,-0.08   :   0.19,81.80%
+sigma_Tibia,Mean SVL :Sex,-0.14,-0.44   :   0.15,84.11%

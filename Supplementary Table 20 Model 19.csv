@@ -1,0 +1,41 @@
+Response variable,Predictor variable,Posterior median,Credible interval,Probability of direction
+Humerus,SVL,1.24,1.11   :   1.36,100.00%
+Humerus,Sex (female),-0.34,-0.51   :   -0.17,99.94%
+Humerus,Observer 1,-0.02,-0.14   :   0.09,63.55%
+Humerus,Observer 2,-0.05,-0.15   :   0.05,81.75%
+Humerus,SVL :Sex,-0.18,-0.30   :   -0.05,99.79%
+Ulna,SVL,1.15,1.07   :   1.23,100.00%
+Ulna,Sex (female),-0.22,-0.31   :   -0.13,99.98%
+Ulna,Observer 1,-0.02,-0.08   :   0.04,73.32%
+Ulna,Observer 2,-0.02,-0.07   :   0.04,74.84%
+Ulna,SVL :Sex,-0.10,-0.19   :   -0.03,99.49%
+Femur,SVL,1.71,1.56   :   1.87,100.00%
+Femur,Sex (female),-0.38,-0.58   :   -0.18,99.91%
+Femur,Observer 1,-0.04,-0.17   :   0.08,73.57%
+Femur,Observer 2,-0.04,-0.16   :   0.07,76.72%
+Femur,SVL :Sex,-0.09,-0.25   :   0.06,88.69%
+Tibia,SVL,1.30,1.18   :   1.42,100.00%
+Tibia,Sex (female),-0.45,-0.57   :   -0.34,100.00%
+Tibia,Observer 1,-0.03,-0.13   :   0.07,70.93%
+Tibia,Observer 2,-0.03,-0.11   :   0.06,72.48%
+Tibia,SVL :Sex,-0.12,-0.23   :   -0.01,98.46%
+sigma_Humerus,Mean SVL,0.34,-0.07   :   0.69,95.98%
+sigma_Humerus,Sex (female),0.15,-0.23   :   0.49,81.56%
+sigma_Humerus,Observer 1,-0.13,-0.27   :   0.00,97.40%
+sigma_Humerus,Observer 2,-0.03,-0.14   :   0.07,73.08%
+sigma_Humerus,Mean SVL :Sex,-0.03,-0.33   :   0.26,60.18%
+sigma_Ulna,Mean SVL,0.25,-0.27   :   0.72,86.48%
+sigma_Ulna,Sex (female),0.25,-0.28   :   0.76,84.18%
+sigma_Ulna,Observer 1,0.05,-0.07   :   0.18,79.32%
+sigma_Ulna,Observer 2,-0.04,-0.14   :   0.06,76.29%
+sigma_Ulna,Mean SVL :Sex,-0.16,-0.64   :   0.40,77.14%
+sigma_Femur,Mean SVL,0.12,-0.26   :   0.49,76.64%
+sigma_Femur,Sex (female),0.03,-0.34   :   0.38,57.57%
+sigma_Femur,Observer 1,-0.17,-0.30   :   -0.05,99.70%
+sigma_Femur,Observer 2,0.04,-0.06   :   0.14,77.15%
+sigma_Femur,Mean SVL :Sex,0.10,-0.23   :   0.41,78.23%
+sigma_Tibia,Mean SVL,0.29,-0.13   :   0.69,92.51%
+sigma_Tibia,Sex (female),0.22,-0.16   :   0.58,88.24%
+sigma_Tibia,Observer 1,0.02,-0.10   :   0.14,59.11%
+sigma_Tibia,Observer 2,0.03,-0.08   :   0.13,69.45%
+sigma_Tibia,Mean SVL :Sex,-0.01,-0.21   :   0.18,52.76%

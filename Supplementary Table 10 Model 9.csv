@@ -1,0 +1,57 @@
+Response variable,Predictor variable,Posterior median,Credible interval,Probability of direction
+Humerus,SD dewlap size,0.18,-0.12   :   0.50,89.68%
+Humerus,SVL,1.23,1.11   :   1.36,100.00%
+Humerus,Sex (female),-0.33,-0.52   :   -0.14,99.78%
+Humerus,Observer 1,-0.02,-0.13   :   0.10,61.75%
+Humerus,Observer 2,-0.04,-0.14   :   0.06,79.87%
+Humerus,SD dewlap size :Sex,-0.04,-0.20   :   0.11,72.16%
+Humerus,SVL :Sex,-0.19,-0.31   :   -0.06,99.81%
+Ulna,SD dewlap size,0.08,-0.06   :   0.22,89.22%
+Ulna,SVL,1.14,1.06   :   1.22,100.00%
+Ulna,Sex (female),-0.22,-0.32   :   -0.12,99.96%
+Ulna,Observer 1,-0.02,-0.08   :   0.05,70.06%
+Ulna,Observer 2,-0.02,-0.07   :   0.04,72.39%
+Ulna,SD dewlap size :Sex,-0.02,-0.10   :   0.06,69.41%
+Ulna,SVL :Sex,-0.11,-0.20   :   -0.03,99.66%
+Femur,SD dewlap size,0.12,-0.17   :   0.40,81.68%
+Femur,SVL,1.69,1.53   :   1.84,100.00%
+Femur,Sex (female),-0.39,-0.61   :   -0.17,99.83%
+Femur,Observer 1,-0.04,-0.17   :   0.09,74.10%
+Femur,Observer 2,-0.04,-0.16   :   0.07,77.07%
+Femur,SD dewlap size :Sex,-0.04,-0.22   :   0.15,69.44%
+Femur,SVL :Sex,-0.12,-0.28   :   0.03,94.23%
+Tibia,SD dewlap size,0.06,-0.25   :   0.36,66.07%
+Tibia,SVL,1.29,1.17   :   1.41,100.00%
+Tibia,Sex (female),-0.45,-0.58   :   -0.33,100.00%
+Tibia,Observer 1,-0.03,-0.13   :   0.07,72.52%
+Tibia,Observer 2,-0.03,-0.11   :   0.06,74.18%
+Tibia,SD dewlap size :Sex,0.00,-0.08   :   0.09,57.19%
+Tibia,SVL :Sex,-0.12,-0.24   :   -0.02,98.85%
+sigma_Humerus,SD dewlap size,-0.11,-0.29   :   0.05,92.96%
+sigma_Humerus,Mean SVL,0.31,-0.11   :   0.66,94.51%
+sigma_Humerus,Sex (female),0.12,-0.27   :   0.47,77.22%
+sigma_Humerus,Observer 1,-0.14,-0.27   :   0.00,97.65%
+sigma_Humerus,Observer 2,-0.04,-0.15   :   0.07,78.43%
+sigma_Humerus,SD dewlap size :Sex,0.04,-0.10   :   0.18,77.03%
+sigma_Humerus,Mean SVL :Sex,-0.03,-0.35   :   0.28,57.15%
+sigma_Ulna,SD dewlap size,-0.17,-0.41   :   0.06,94.44%
+sigma_Ulna,Mean SVL,0.19,-0.36   :   0.66,81.13%
+sigma_Ulna,Sex (female),0.20,-0.35   :   0.71,79.57%
+sigma_Ulna,Observer 1,0.05,-0.07   :   0.17,78.32%
+sigma_Ulna,Observer 2,-0.04,-0.14   :   0.06,77.64%
+sigma_Ulna,SD dewlap size :Sex,0.06,-0.18   :   0.33,72.68%
+sigma_Ulna,Mean SVL :Sex,-0.12,-0.63   :   0.53,72.32%
+sigma_Femur,SD dewlap size,-0.13,-0.30   :   0.02,95.88%
+sigma_Femur,Mean SVL,0.09,-0.25   :   0.44,71.48%
+sigma_Femur,Sex (female),-0.01,-0.37   :   0.34,51.01%
+sigma_Femur,Observer 1,-0.18,-0.30   :   -0.05,99.73%
+sigma_Femur,Observer 2,0.03,-0.08   :   0.13,70.50%
+sigma_Femur,SD dewlap size :Sex,-0.02,-0.19   :   0.15,63.00%
+sigma_Femur,Mean SVL :Sex,0.09,-0.28   :   0.46,72.47%
+sigma_Tibia,SD dewlap size,-0.14,-0.37   :   0.07,92.24%
+sigma_Tibia,Mean SVL,0.26,-0.17   :   0.66,90.42%
+sigma_Tibia,Sex (female),0.18,-0.20   :   0.55,84.82%
+sigma_Tibia,Observer 1,0.02,-0.11   :   0.14,60.94%
+sigma_Tibia,Observer 2,0.03,-0.08   :   0.13,68.51%
+sigma_Tibia,SD dewlap size :Sex,-0.03,-0.12   :   0.06,74.87%
+sigma_Tibia,Mean SVL :Sex,-0.02,-0.23   :   0.18,59.50%
